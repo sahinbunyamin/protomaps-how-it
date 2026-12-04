@@ -1,0 +1,7 @@
+# Ignore CLI binaries and large custom map extracts
+pmtiles.exe
+pmtiles
+*.zip
+*.tar.gz
+*.pmtiles
+!viewer/england_wales_z10.pmtiles
